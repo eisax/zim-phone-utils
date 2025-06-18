@@ -57,8 +57,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache
 .cache
@@ -88,7 +86,6 @@ logs
 *.log
 
 # Editor directories and files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -102,3 +99,4 @@ logs
 .Trashes
 ehthumbs.db
 Thumbs.db 
+config.bat
